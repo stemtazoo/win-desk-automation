@@ -1,0 +1,19 @@
+# --- Core automation libraries ---
+pyautogui
+pywinauto
+
+# Screen capture & image recognition
+pillow
+opencv-python
+mss
+
+# Keyboard / Windows integration
+keyboard
+pywin32
+
+# Browser automation
+selenium
+webdriver-manager
+
+# Optional but recommended for robustness
+requests

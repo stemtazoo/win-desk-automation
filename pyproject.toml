@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "win-desk-automation"
+version = "0.1.0"
+description = "Windows Desktop Automation Utility using pyautogui, pywinauto, selenium, and playwright."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Your Name", email = "your-email@example.com" }
+]
+
+requires-python = ">=3.10"
+
+dependencies = [
+    "pyautogui",
+    "pywinauto",
+    "pillow",
+    "opencv-python",
+    "keyboard",
+    "pywin32",
+    "selenium",
+    "webdriver-manager",
+    "requests",
+]
+
+
+[project.urls]
+Homepage = "https://github.com/yourname/win-desk-automation"
+Documentation = "https://github.com/yourname/win-desk-automation/tree/main/docs"
+Source = "https://github.com/yourname/win-desk-automation"
+Issues = "https://github.com/yourname/win-desk-automation/issues"
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["win_desk_automation*"]
+
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
